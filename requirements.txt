@@ -2,7 +2,7 @@ fastapi
 uvicorn
 sqlalchemy
 pandas
-scikit-learn
+scikit-learn==1.9.1
 pydantic
 python-multipart
-joblib
+joblib==1.6.0
